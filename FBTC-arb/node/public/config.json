@@ -1,0 +1,40 @@
+{
+  "etf": {
+    "ticker": "FBTC",
+    "name": "Fidelity Wise Origin Bitcoin Fund",
+    "creationUnitShares": 25000,
+    "btcPerShare": 0.000861,
+    "_btcPerShareNote": "Underlying (Bitcoin) units per share for FBTC. Verify against the issuer / feed; do NOT recompute from mid/spot (that forces NAV = mid and zeroes the basis).",
+    "sharesOutstanding": 197700000,
+    "sponsor": "FD Funds Management LLC (Fidelity)",
+    "custodian": "Fidelity Digital Asset Services, LLC",
+    "managementFeeBps": 25
+  },
+  "bitcoin": {
+    "ticker": "BTC-USD"
+  },
+  "market": {
+    "_btcSpotUsdNote": "Dry-run seed only; the live feed overrides it. Kept near spot so --dry-run produces realistic ARKB levels instead of an $85k fantasy.",
+    "btcSpotUsd": 64000
+  },
+  "costs": {
+    "creationRedemptionFeeUsd": 500,
+    "_creationRedemptionFeeNote": "NOT PUBLICLY DISCLOSED. Exhibit E of AP Agreement is private. PARAMETERS.md estimates $100-$300; the live arkb.openexa.com build uses $500 and that is the figure adopted here. It dominates the cost model (~47 of ~52.5 bps), so revisit it before trusting any signal.",
+    "etfCommissionPerShare": 0.005,
+    "btcExecutionBps": 0,
+    "marketImpactBps": 1,
+    "btcSpotSpreadBps": 1
+  },
+  "signals": {
+    "minSpreadAfterCostsBps": 5,
+    "cooldownMs": 15000
+  },
+  "analysis": {
+    "startDate": "2024-01-11"
+  },
+  "coinbase": {
+    "wsUrl": "wss://ws-feed.exchange.coinbase.com",
+    "restUrl": "/api/spot"
+  },
+  "marketOverviewUrl": "/api/market-overview"
+}

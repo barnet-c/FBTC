@@ -1,0 +1,9 @@
+{
+  "name": "fbtc-api",
+  "version": "1.0.0",
+  "description": "Yahoo Finance proxy for the FBTC dashboard (avoids browser CORS on a static site). Swap for a first-party feed later.",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
+}
